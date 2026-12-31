@@ -12,7 +12,7 @@ Import the TAR directly with Publii’s **Install from backup**. Do not unpack i
 
 ![Business Studio homepage with services, case studies, insights, and a contact call to action](https://cdn.jsdelivr.net/gh/golinuxcloud-com/publii-starter-websites@6fca31b76f83b1d8ec5556148c215645a2b3fbe3/templates/business-studio/screenshots/homepage.png)
 
-[Open the original screenshot](screenshots/homepage.png) · [MIT License](../../LICENSE)
+[Open the full-size screenshot](https://cdn.jsdelivr.net/gh/golinuxcloud-com/publii-starter-websites@6fca31b76f83b1d8ec5556148c215645a2b3fbe3/templates/business-studio/screenshots/homepage.png) · [MIT License](../../LICENSE)
 
 ## Features
 

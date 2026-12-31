@@ -1,6 +1,6 @@
 MIT License
 
-Copyright (c) 2026 Publii Starter Websites contributors
+Copyright (c) 2026 GoLinuxCloud
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
@@ -19,16 +19,3 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
-
----
-
-Scope and project notice (not additional license conditions)
-
-This license covers original starter material provided by its contributors,
-including original material in the release archive, to the extent they hold
-the rights to license it. It does not cover Publii itself, third-party material,
-or third-party trademarks.
-
-This is an unofficial educational snapshot, not an official Publii release.
-No maintenance, support, updates, or bug fixes are promised. Users are
-responsible for reviewing, adapting, and maintaining their own copies.

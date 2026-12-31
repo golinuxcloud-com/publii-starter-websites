@@ -18,6 +18,6 @@ Use the named backup under **Assets**, not GitHub’s automatically generated **
 
 Follow the [shared import instructions](../../README.md#import-a-template-as-a-new-site) to restore the TAR as a separate site. Preview it locally and replace the sample content, images, author details, and legal text before publishing.
 
-This is an unofficial educational snapshot, provided as-is with no maintenance, support, or promise of future releases. See the [license and scope notice](../../LICENSE).
+The download includes the [MIT License](../../LICENSE) and [asset notices](THIRD-PARTY-NOTICES.md).
 
 [Back to the template catalog](../../README.md#template-catalog)

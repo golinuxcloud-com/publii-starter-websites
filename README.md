@@ -4,24 +4,36 @@ Free, ready-to-import website templates for the Publii desktop CMS, provided by 
 
 Download a starter website, import it into Publii, customize the content and design, and publish it using your preferred static hosting provider. No coding is required to get started.
 
-## Template catalog
+## Available Templates
 
-- [Signal Stack](templates/signal-stack/README.md) — an editorial blog about static sites, design, and publishing. [Direct download: v1.0.0 (.tar)](https://github.com/golinuxcloud-com/publii-starter-websites/releases/download/signal-stack-v1.0.0/signal-stack-blog-12-31-2026-11-08-58.tar)
+### Modern Blog
 
-Open a template’s README to choose a version and check the Publii build it was tested with. You can also [browse all GitHub Releases](https://github.com/golinuxcloud-com/publii-starter-websites/releases).
+A modern editorial blog with sample posts, topic pages, and a focus layout for reading. The demo site is branded Signal Stack.
 
-## Import a template as a new site
+[Download v1.0.0 (.tar)](https://github.com/golinuxcloud-com/publii-starter-websites/releases/download/modern-blog-v1.0.0/modern-blog-v1.0.0.tar) · [Choose a version and view compatibility](templates/modern-blog/README.md)
+
+### Small Business
+
+Not yet available. Intended for a business website with service and contact pages.
+
+### Product Catalogue
+
+Not yet available. Intended for showcasing products without a cart or checkout.
+
+[Browse all releases](https://github.com/golinuxcloud-com/publii-starter-websites/releases) · [How to add a template or publish a version](RELEASING.md)
+
+## Installation
 
 1. Use the template’s direct download link or download its named `.tar` under **Assets** on the release page. Do not use GitHub’s automatically generated **Source code** downloads or unpack the TAR.
 2. Open Publii. If you already have a site, click its logo at the top of the left sidebar, then choose **Add new website**.
 3. Select **Install from backup**, drop in the TAR or use **Choose file**, and click **Create website**. Use a new site name if Publii offers to replace an existing site.
-4. Preview the restored site locally. Replace the sample content, images, author details, and legal text as needed, and configure your own domain and publishing settings before syncing.
+4. Preview the restored site locally. Replace the demo branding, sample content, images, author details, and legal text as needed.
 
 See Publii’s [website backup documentation](https://getpublii.com/docs/website-backups.html) for the official restore instructions.
 
-## Adding a template or version
+## Publishing Your Website
 
-Give each template its own `templates/<template-slug>/README.md` and link to it from the catalog. For each version, publish a GitHub Release tagged `<template-slug>-v<version>` (for example, `signal-stack-v1.0.0`) and attach the Publii backup TAR under **Assets**. Include `LICENSE` and any applicable third-party notices in the TAR, and keep the TAR out of Git. Add the direct download, release link, and tested Publii version to that template’s README.
+Set your website URL and choose a publishing method in Publii’s server settings. Use a supported deployment option, or select **Manual deployment** to export the generated static files for your hosting provider. Check the preview before syncing or uploading. The backup TAR is for importing into Publii; it is not the website you upload to your host. See [Publii’s publishing documentation](https://getpublii.com/docs/server-configuration.html).
 
 ## License
 

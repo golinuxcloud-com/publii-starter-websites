@@ -4,7 +4,7 @@ For small businesses, agencies, startups, and freelancers.
 
 ## Download
 
-**v0.1** · [Download `business-studio-v0.1.tar`](https://github.com/golinuxcloud-com/publii-starter-websites/releases/download/business-studio-v0.1/business-studio-v0.1.tar) · [Release notes](https://github.com/golinuxcloud-com/publii-starter-websites/releases/tag/business-studio-v0.1)
+**v0.1** · [Download `business-studio-v0.1.tar`](https://github.com/golinuxcloud-com/publii-starter-websites/releases/download/v0.1/business-studio-v0.1.tar) · [Release notes](https://github.com/golinuxcloud-com/publii-starter-websites/releases/tag/v0.1)
 
 Import the TAR directly with Publii’s **Install from backup**. Do not unpack it first. See the [quick installation instructions](../../README.md#quick-installation).
 

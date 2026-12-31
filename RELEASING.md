@@ -12,6 +12,6 @@ Choose a display name that describes the website type and design, such as **Tech
 
 ## Publishing
 
-1. Use `<template-slug>-v<version>` for the release tag and `<template-slug>-v<version>.tar` for the attached file. Publish v1.0.0 only after the rights and import checks pass.
+1. Use one GitHub Release tagged `v<version>` for a version shared by the templates. Attach each `<template-slug>-v<version>.tar` under **Assets** and list the downloads in the release notes. If a template ships an independent update, use `<template-slug>-v<version>` for its release tag. Publish v1.0.0 only after the rights and import checks pass.
 2. Verify each public asset and update the catalog and template README download links. Add a live preview link once a public demo is available and checked.
 3. Keep existing releases while users depend on their links. Retire obsolete releases only when their downloads can be removed without breaking a supported workflow.

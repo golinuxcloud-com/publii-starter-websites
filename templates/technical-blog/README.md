@@ -4,7 +4,7 @@ For bloggers, technical writers, and independent publishers.
 
 ## Download
 
-**v0.1** · [Download `technical-blog-v0.1.tar`](https://github.com/golinuxcloud-com/publii-starter-websites/releases/download/technical-blog-v0.1/technical-blog-v0.1.tar) · [Release notes](https://github.com/golinuxcloud-com/publii-starter-websites/releases/tag/technical-blog-v0.1)
+**v0.1** · [Download `technical-blog-v0.1.tar`](https://github.com/golinuxcloud-com/publii-starter-websites/releases/download/v0.1/technical-blog-v0.1.tar) · [Release notes](https://github.com/golinuxcloud-com/publii-starter-websites/releases/tag/v0.1)
 
 Import the TAR directly with Publii’s **Install from backup**. Do not unpack it first. See the [quick installation instructions](../../README.md#quick-installation).
 

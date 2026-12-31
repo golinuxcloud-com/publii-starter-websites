@@ -15,11 +15,13 @@ Download a starter website, import it into Publii, customize the content and des
 
 ## Available Templates
 
+[Browse releases by version](https://github.com/golinuxcloud-com/publii-starter-websites/releases). Each grouped release lists the template backups under **Assets**.
+
 ### Technical Blog
 
 For bloggers, technical writers, and independent publishers.
 
-[Screenshot and features](templates/technical-blog/README.md) · [Download v0.1 (.tar)](https://github.com/golinuxcloud-com/publii-starter-websites/releases/download/technical-blog-v0.1/technical-blog-v0.1.tar)
+[Screenshot and features](templates/technical-blog/README.md) · [Download v0.1 (.tar)](https://github.com/golinuxcloud-com/publii-starter-websites/releases/download/v0.1/technical-blog-v0.1.tar)
 
 <a href="templates/technical-blog/README.md"><img width="260" alt="Technical Blog homepage" src="https://cdn.jsdelivr.net/gh/golinuxcloud-com/publii-starter-websites@5e758cfb6c86900d9caee132a7abdd3c938dd213/templates/technical-blog/screenshots/homepage.png"></a>
 
@@ -27,7 +29,7 @@ For bloggers, technical writers, and independent publishers.
 
 For small businesses, agencies, startups, and freelancers.
 
-[Screenshot and features](templates/business-studio/README.md) · [Download v0.1 (.tar)](https://github.com/golinuxcloud-com/publii-starter-websites/releases/download/business-studio-v0.1/business-studio-v0.1.tar)
+[Screenshot and features](templates/business-studio/README.md) · [Download v0.1 (.tar)](https://github.com/golinuxcloud-com/publii-starter-websites/releases/download/v0.1/business-studio-v0.1.tar)
 
 <a href="templates/business-studio/README.md"><img width="260" alt="Business Studio homepage" src="https://cdn.jsdelivr.net/gh/golinuxcloud-com/publii-starter-websites@6fca31b76f83b1d8ec5556148c215645a2b3fbe3/templates/business-studio/screenshots/homepage.png"></a>
 
@@ -35,7 +37,7 @@ For small businesses, agencies, startups, and freelancers.
 
 For retailers, product catalogues, and small online businesses. Payment processing, inventory automation, and order management require external services.
 
-[Screenshot and features](templates/retail-store/README.md) · [Download v0.1 (.tar)](https://github.com/golinuxcloud-com/publii-starter-websites/releases/download/retail-store-v0.1/retail-store-v0.1.tar)
+[Screenshot and features](templates/retail-store/README.md) · [Download v0.1 (.tar)](https://github.com/golinuxcloud-com/publii-starter-websites/releases/download/v0.1/retail-store-v0.1.tar)
 
 <a href="templates/retail-store/README.md"><img width="260" alt="Retail Store homepage" src="https://cdn.jsdelivr.net/gh/golinuxcloud-com/publii-starter-websites@5e758cfb6c86900d9caee132a7abdd3c938dd213/templates/retail-store/screenshots/homepage.png"></a>
 

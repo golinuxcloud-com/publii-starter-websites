@@ -23,7 +23,7 @@ For bloggers, technical writers, and independent publishers.
 
 [Screenshot and features](templates/technical-blog/README.md) · [Download v0.1 (.tar)](https://github.com/golinuxcloud-com/publii-starter-websites/releases/download/v0.1/technical-blog-v0.1.tar)
 
-<a href="templates/technical-blog/README.md"><img width="260" alt="Technical Blog homepage" src="https://cdn.jsdelivr.net/gh/golinuxcloud-com/publii-starter-websites@5e758cfb6c86900d9caee132a7abdd3c938dd213/templates/technical-blog/screenshots/homepage.png"></a>
+<a href="templates/technical-blog/README.md#screenshot"><img width="360" alt="Technical Blog homepage preview" src="https://cdn.jsdelivr.net/gh/golinuxcloud-com/publii-starter-websites@996119255ed02e64c4c19e64da345d9888633a87/assets/previews/technical-blog.webp"></a>
 
 ### Business Studio
 
@@ -31,7 +31,7 @@ For small businesses, agencies, startups, and freelancers.
 
 [Screenshot and features](templates/business-studio/README.md) · [Download v0.1 (.tar)](https://github.com/golinuxcloud-com/publii-starter-websites/releases/download/v0.1/business-studio-v0.1.tar)
 
-<a href="templates/business-studio/README.md"><img width="260" alt="Business Studio homepage" src="https://cdn.jsdelivr.net/gh/golinuxcloud-com/publii-starter-websites@6fca31b76f83b1d8ec5556148c215645a2b3fbe3/templates/business-studio/screenshots/homepage.png"></a>
+<a href="templates/business-studio/README.md#screenshot"><img width="360" alt="Business Studio homepage preview" src="https://cdn.jsdelivr.net/gh/golinuxcloud-com/publii-starter-websites@996119255ed02e64c4c19e64da345d9888633a87/assets/previews/business-studio.webp"></a>
 
 ### Retail Store
 
@@ -39,7 +39,7 @@ For retailers, product catalogues, and small online businesses. Payment processi
 
 [Screenshot and features](templates/retail-store/README.md) · [Download v0.1 (.tar)](https://github.com/golinuxcloud-com/publii-starter-websites/releases/download/v0.1/retail-store-v0.1.tar)
 
-<a href="templates/retail-store/README.md"><img width="260" alt="Retail Store homepage" src="https://cdn.jsdelivr.net/gh/golinuxcloud-com/publii-starter-websites@5e758cfb6c86900d9caee132a7abdd3c938dd213/templates/retail-store/screenshots/homepage.png"></a>
+<a href="templates/retail-store/README.md#screenshot"><img width="360" alt="Retail Store homepage preview" src="https://cdn.jsdelivr.net/gh/golinuxcloud-com/publii-starter-websites@996119255ed02e64c4c19e64da345d9888633a87/assets/previews/retail-store.webp"></a>
 
 ## Requirements
 

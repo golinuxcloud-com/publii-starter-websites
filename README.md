@@ -4,45 +4,61 @@ Free, ready-to-import website templates for the Publii desktop CMS, provided by 
 
 Download a starter website, import it into Publii, customize the content and design, and publish it using your preferred static hosting provider. No coding is required to get started.
 
+## Key features
+
+- Free, ready-to-import complete websites you can customize in Publii’s graphical interface.
+- Multiple color and typography presets, light and dark modes, and responsive layouts.
+- Configurable navigation, page layouts, sidebars, and footers.
+- Built-in browser-side search, plus SEO and social sharing metadata support.
+- Compatible with static hosting. No paid plugins or services are required to use the templates.
+- Personal and commercial use of material covered by the [license](#license).
+
 ## Available Templates
 
 ### Technical Blog
 
-An editorial blog with sample technical articles, topic pages, and a focus layout for reading.
+For bloggers, technical writers, and independent publishers.
 
-[Download v0.1 (.tar)](https://github.com/golinuxcloud-com/publii-starter-websites/releases/download/technical-blog-v0.1/technical-blog-v0.1.tar) · [Details and screenshot](templates/technical-blog/README.md)
+[Screenshot and features](templates/technical-blog/README.md) · [Download v0.1 (.tar)](https://github.com/golinuxcloud-com/publii-starter-websites/releases/download/technical-blog-v0.1/technical-blog-v0.1.tar)
+
+<a href="templates/technical-blog/README.md"><img width="260" alt="Technical Blog homepage" src="https://cdn.jsdelivr.net/gh/golinuxcloud-com/publii-starter-websites@5e758cfb6c86900d9caee132a7abdd3c938dd213/templates/technical-blog/screenshots/homepage.png"></a>
 
 ### Business Studio
 
-A service-business website with service pages, case studies, insights, and a contact page.
+For small businesses, agencies, startups, and freelancers.
 
-[Download v0.1 (.tar)](https://github.com/golinuxcloud-com/publii-starter-websites/releases/download/business-studio-v0.1/business-studio-v0.1.tar) · [Details and screenshot](templates/business-studio/README.md)
+[Screenshot and features](templates/business-studio/README.md) · [Download v0.1 (.tar)](https://github.com/golinuxcloud-com/publii-starter-websites/releases/download/business-studio-v0.1/business-studio-v0.1.tar)
+
+<a href="templates/business-studio/README.md"><img width="260" alt="Business Studio homepage" src="https://cdn.jsdelivr.net/gh/golinuxcloud-com/publii-starter-websites@6fca31b76f83b1d8ec5556148c215645a2b3fbe3/templates/business-studio/screenshots/homepage.png"></a>
 
 ### Retail Store
 
-A retail catalogue with sample products, categories, and a demo cart. It does not process payments.
+For retailers, product catalogues, and small online businesses. Payment processing, inventory automation, and order management require external services.
 
-[Download v0.1 (.tar)](https://github.com/golinuxcloud-com/publii-starter-websites/releases/download/retail-store-v0.1/retail-store-v0.1.tar) · [Details and screenshot](templates/retail-store/README.md)
+[Screenshot and features](templates/retail-store/README.md) · [Download v0.1 (.tar)](https://github.com/golinuxcloud-com/publii-starter-websites/releases/download/retail-store-v0.1/retail-store-v0.1.tar)
 
-[Browse all releases](https://github.com/golinuxcloud-com/publii-starter-websites/releases) · [How to add a template or publish a version](RELEASING.md)
+<a href="templates/retail-store/README.md"><img width="260" alt="Retail Store homepage" src="https://cdn.jsdelivr.net/gh/golinuxcloud-com/publii-starter-websites@5e758cfb6c86900d9caee132a7abdd3c938dd213/templates/retail-store/screenshots/homepage.png"></a>
 
-## Installation
+## Requirements
 
-1. Use the template’s direct download link or download its named `.tar` under **Assets** on the release page. Do not use GitHub’s automatically generated **Source code** downloads or unpack the TAR.
-2. Open Publii. If you already have a site, click its logo at the top of the left sidebar, then choose **Add new website**.
-3. Select **Install from backup**, drop in the TAR or use **Choose file**, and click **Create website**. Use a new site name if Publii offers to replace an existing site.
-4. Preview the restored site locally. Replace the demo branding, sample content, images, author details, and legal text as needed.
+Install the Publii desktop app. The reported test environment is **Publii 0.48.4 on Windows**; see the release notes for validation of a specific download.
 
-See Publii’s [website backup documentation](https://getpublii.com/docs/website-backups.html) for the official restore instructions.
+## Quick installation
 
-## Publishing Your Website
+1. [Download and install Publii](https://getpublii.com/download/).
+2. Download your preferred template’s `.tar` using the link above. Do not unpack it or use GitHub’s **Source code** archive.
+3. In Publii, select **Install from backup**.
+4. Import the TAR, customize the site, and preview it.
+5. Publish using your preferred static hosting provider.
 
-Set your website URL and choose a publishing method in Publii’s server settings. Use a supported deployment option, or select **Manual deployment** to export the generated static files for your hosting provider. Check the preview before syncing or uploading. The backup TAR is for importing into Publii; it is not the website you upload to your host. See [Publii’s publishing documentation](https://getpublii.com/docs/server-configuration.html).
+For details, see Publii’s official [backup and import guide](https://getpublii.com/docs/website-backups.html) and [publishing guide](https://getpublii.com/docs/server-configuration.html).
 
 ## License
 
-The [MIT License](LICENSE) covers the original template material GoLinuxCloud has rights to license, including for commercial use. Publii itself, third-party material, and third-party trademarks are not covered. See the [asset notices](THIRD-PARTY-NOTICES.md).
+The [MIT License](LICENSE) covers original template material GoLinuxCloud has rights to license, for personal and commercial use. It does not grant rights to Publii, third-party material, or trademarks. See the [asset notices](THIRD-PARTY-NOTICES.md) before reusing sample images.
 
 ## Disclaimer
 
 These templates are independent community resources provided as-is, without warranty or guaranteed technical support, maintenance or future compatibility updates. Users are responsible for reviewing, customizing and maintaining their websites. This project is not affiliated with or endorsed by Publii.
+
+Before publishing, replace sample policies, contact details, business information, testimonials, and any artwork you do not have permission to use.

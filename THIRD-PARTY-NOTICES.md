@@ -1,5 +1,6 @@
 # Template asset notices
 
-- **Themes and scripts:** The backups include their own theme files and scripts. No separate third-party theme, JavaScript package, or font files were identified in the supplied archives.
-- **Images:** Sample images and theme graphics are bundled. The supplied archives do not include image attribution or license notices. This does not establish ownership or permission; replace sample images before publishing if you cannot verify the rights to reuse them.
+- **Themes and scripts:** No separate third-party theme package, JavaScript dependency, or font file was identified in the v0.1 backups. The exports do not document the origin of individual theme files or reused snippets.
+- **Images:** The v0.1 backups do not identify creators or redistribution licenses for their sample images and graphics. Do not assume the images are covered by MIT; replace them before publishing unless you can independently verify permission.
+- **Demo content:** Sample names, portraits, testimonials, contact details, and policies are placeholders. Do not use them as real endorsements, business details, or legal policies.
 - **Publii:** The desktop CMS is a separate download and is not included in the backups. Its own license applies.

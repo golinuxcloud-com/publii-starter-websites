@@ -2,7 +2,16 @@
 
 Choose a display name that describes the website type and design, such as **Technical Blog**, **Business Studio**, or **Retail Store**. Say explicitly when a shop template does not process payments.
 
-1. Give each template its own `templates/<template-slug>/README.md` and link to it from **Available Templates** in the root README.
-2. Use `<template-slug>-v<version>` for the GitHub release tag and `<template-slug>-v<version>.tar` for the downloadable Publii backup. For example: `technical-blog-v0.1` and `technical-blog-v0.1.tar`.
-3. Keep the same version in the backup's root `VERSION` file and in `input/themes/<template-slug>/config.json`. Keep `input/` at the archive root for Publii import. Include `LICENSE` and applicable third-party notices. Attach the TAR to the GitHub Release under **Assets** and keep it out of Git.
-4. Record the Publii version and build if the released backup was import-tested. Link the TAR and release from the template’s version list.
+## Before publishing
+
+1. Record the source, creator, redistribution permission, and required notice for bundled artwork and reused theme code. Check embedded and derived images too, including responsive variants, thumbnails, and social previews. Remove or replace anything that cannot be cleared. For Retail Store, check the source of `art/products.jpg` if it is used upstream, and trace the product images shipped in the backup; the current export does not contain a file at that path.
+2. Remove real-person photos from fictional testimonials, including unused files and references. Check the sample policies, contact details, and business information as well.
+3. Keep reviewed theme source under `templates/<template-slug>/theme/` in version control. Keep each public template’s README and screenshots with it, and keep TAR archives out of Git.
+4. Put the same version in the backup’s top-level `VERSION` file and in `input/themes/<template-slug>/config.json`. Keep `input/` at the archive root and include both `LICENSE` and `THIRD-PARTY-NOTICES.md`. Preserve any applicable third-party license text.
+5. Import each exact candidate as a fresh site on Windows with Publii 0.48.4, preview and export it, and record the actual build tested. Check responsive views, dark mode, navigation and search, and the Retail Store enquiry and external checkout links. Record only environments and behavior actually verified.
+
+## Publishing
+
+1. Use `<template-slug>-v<version>` for the release tag and `<template-slug>-v<version>.tar` for the attached file. Publish v1.0.0 only after the rights and import checks pass.
+2. Verify each public asset and update the catalog and template README download links. Add a live preview link once a public demo is available and checked.
+3. Keep existing releases while users depend on their links. Retire obsolete releases only when their downloads can be removed without breaking a supported workflow.

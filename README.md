@@ -10,11 +10,13 @@ Download a starter website, import it into Publii, customize the content and des
 
 A modern editorial blog with sample posts, topic pages, and a focus layout for reading. The demo site is branded Signal Stack.
 
-[Download v1.0.0 (.tar)](https://github.com/golinuxcloud-com/publii-starter-websites/releases/download/modern-blog-v1.0.0/modern-blog-v1.0.0.tar) · [Choose a version and view compatibility](templates/modern-blog/README.md)
+[Download v0.1 (.tar)](https://github.com/golinuxcloud-com/publii-starter-websites/releases/download/modern-blog-v0.1/modern-blog-v0.1.tar) · [View versions and screenshots](templates/modern-blog/README.md)
 
 ### Small Business
 
-Not yet available. Intended for a business website with service and contact pages.
+A business website with services, case studies, insights, and a contact page. The demo site is branded Northline Studio.
+
+[Download v0.1 (.tar)](https://github.com/golinuxcloud-com/publii-starter-websites/releases/download/small-business-v0.1/small-business-v0.1.tar) · [View versions and screenshot](templates/small-business/README.md)
 
 ### Product Catalogue
 

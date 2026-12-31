@@ -4,7 +4,9 @@ Modern Blog is an editorial blog template for Publii. The included sample site i
 
 ## Choose a version
 
-- **v1.0.0** — originally tested as Signal Stack with Publii **0.48.4 (build 17606)**. [Download `modern-blog-v1.0.0.tar`](https://github.com/golinuxcloud-com/publii-starter-websites/releases/download/modern-blog-v1.0.0/modern-blog-v1.0.0.tar) · [Release notes](https://github.com/golinuxcloud-com/publii-starter-websites/releases/tag/modern-blog-v1.0.0)
+- **v0.1** — first draft. [Download `modern-blog-v0.1.tar`](https://github.com/golinuxcloud-com/publii-starter-websites/releases/download/modern-blog-v0.1/modern-blog-v0.1.tar) · [Release notes](https://github.com/golinuxcloud-com/publii-starter-websites/releases/tag/modern-blog-v0.1)
+
+An earlier backup was tested with Publii **0.48.4 (build 17606)**. The v0.1 archive was checked for structure and database integrity, but a desktop import was not independently retested.
 
 Use the named backup under **Assets**, not GitHub’s automatically generated **Source code** downloads.
 

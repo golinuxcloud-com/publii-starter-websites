@@ -8,6 +8,26 @@ Modern Blog is an editorial blog template for Publii. The included sample site i
 
 Use the named backup under **Assets**, not GitHub’s automatically generated **Source code** downloads.
 
+## Screenshots
+
+The Signal Stack demo homepage in light mode:
+
+![Modern Blog homepage in light mode, showing the hero, topic navigation, and recent posts](screenshots/homepage-light.png)
+
+<details>
+<summary>Homepage in dark mode</summary>
+
+![Modern Blog homepage in dark mode, with the same hero and recent post grid](screenshots/homepage-dark.png)
+
+</details>
+
+<details>
+<summary>Example blog post</summary>
+
+![Modern Blog post with a featured image, table of contents, sidebar, and related articles](screenshots/blog-post.png)
+
+</details>
+
 ## What’s included
 
 - The Modern Blog theme with Handlebars templates, CSS, JavaScript, and a focus layout for posts and pages.

@@ -10,23 +10,21 @@ Use the named backup under **Assets**, not GitHub’s automatically generated **
 
 ## Screenshots
 
-The Signal Stack demo homepage in light mode:
+The screenshots show the included Signal Stack demo site.
 
-![Modern Blog homepage in light mode, showing the hero, topic navigation, and recent posts](screenshots/homepage-light.png)
+[Open light homepage](https://raw.githubusercontent.com/golinuxcloud-com/publii-starter-websites/main/templates/modern-blog/screenshots/homepage-light.png) · [Open dark homepage](https://raw.githubusercontent.com/golinuxcloud-com/publii-starter-websites/main/templates/modern-blog/screenshots/homepage-dark.png) · [Open example post](https://raw.githubusercontent.com/golinuxcloud-com/publii-starter-websites/main/templates/modern-blog/screenshots/blog-post.png)
 
-<details>
-<summary>Homepage in dark mode</summary>
+### Homepage in light mode
 
-![Modern Blog homepage in dark mode, with the same hero and recent post grid](screenshots/homepage-dark.png)
+![Modern Blog homepage in light mode, showing the hero, topic navigation, and recent posts](https://raw.githubusercontent.com/golinuxcloud-com/publii-starter-websites/main/templates/modern-blog/screenshots/homepage-light.png)
 
-</details>
+### Homepage in dark mode
 
-<details>
-<summary>Example blog post</summary>
+![Modern Blog homepage in dark mode, with the same hero and recent post grid](https://raw.githubusercontent.com/golinuxcloud-com/publii-starter-websites/main/templates/modern-blog/screenshots/homepage-dark.png)
 
-![Modern Blog post with a featured image, table of contents, sidebar, and related articles](screenshots/blog-post.png)
+### Example blog post
 
-</details>
+![Modern Blog post with a featured image, table of contents, sidebar, and related articles](https://raw.githubusercontent.com/golinuxcloud-com/publii-starter-websites/main/templates/modern-blog/screenshots/blog-post.png)
 
 ## What’s included
 

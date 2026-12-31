@@ -16,15 +16,15 @@ The screenshots show the included Signal Stack demo site.
 
 ### Homepage in light mode
 
-![Modern Blog homepage in light mode, showing the hero, topic navigation, and recent posts](https://raw.githubusercontent.com/golinuxcloud-com/publii-starter-websites/main/templates/modern-blog/screenshots/homepage-light.png)
+![Modern Blog homepage in light mode, showing the hero, topic navigation, and recent posts](https://cdn.jsdelivr.net/gh/golinuxcloud-com/publii-starter-websites@0cfaae2/templates/modern-blog/screenshots/homepage-light.png)
 
 ### Homepage in dark mode
 
-![Modern Blog homepage in dark mode, with the same hero and recent post grid](https://raw.githubusercontent.com/golinuxcloud-com/publii-starter-websites/main/templates/modern-blog/screenshots/homepage-dark.png)
+![Modern Blog homepage in dark mode, with the same hero and recent post grid](https://cdn.jsdelivr.net/gh/golinuxcloud-com/publii-starter-websites@0cfaae2/templates/modern-blog/screenshots/homepage-dark.png)
 
 ### Example blog post
 
-![Modern Blog post with a featured image, table of contents, sidebar, and related articles](https://raw.githubusercontent.com/golinuxcloud-com/publii-starter-websites/main/templates/modern-blog/screenshots/blog-post.png)
+![Modern Blog post with a featured image, table of contents, sidebar, and related articles](https://cdn.jsdelivr.net/gh/golinuxcloud-com/publii-starter-websites@0cfaae2/templates/modern-blog/screenshots/blog-post.png)
 
 ## What’s included
 

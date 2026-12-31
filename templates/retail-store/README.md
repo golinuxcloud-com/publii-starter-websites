@@ -10,6 +10,6 @@ Import the TAR directly with Publii’s **Install from backup**. Do not unpack i
 
 ## Screenshot
 
-![Retail Store homepage with product categories, collections, and recent journal posts](https://cdn.jsdelivr.net/gh/golinuxcloud-com/publii-starter-websites@main/templates/retail-store/screenshots/homepage.png)
+![Retail Store homepage with product categories, collections, and recent journal posts](https://cdn.jsdelivr.net/gh/golinuxcloud-com/publii-starter-websites@5e758cfb6c86900d9caee132a7abdd3c938dd213/templates/retail-store/screenshots/homepage.png)
 
 [Open the original screenshot](screenshots/homepage.png) · [MIT License](../../LICENSE)

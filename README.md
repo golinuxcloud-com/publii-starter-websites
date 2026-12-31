@@ -6,9 +6,9 @@ Download a sample website, restore it in the [Publii desktop CMS](https://getpub
 
 ## Signal Stack
 
-[Download the Signal Stack backup](https://github.com/golinuxcloud-com/publii-starter-websites/releases/download/signal-stack-v1.0.0/signal-stack-blog-12-31-2026-11-08-58.tar) · [Release notes](https://github.com/golinuxcloud-com/publii-starter-websites/releases/tag/signal-stack-v1.0.0)
+[Download Signal Stack v1.0.0 (.tar)](https://github.com/golinuxcloud-com/publii-starter-websites/releases/download/signal-stack-v1.0.0/signal-stack-blog-12-31-2026-11-08-58.tar) · [Choose a version](https://github.com/golinuxcloud-com/publii-starter-websites/releases) · [v1.0.0 release notes](https://github.com/golinuxcloud-com/publii-starter-websites/releases/tag/signal-stack-v1.0.0)
 
-**Tested with Publii 0.48.4 (build 17606).**
+**Signal Stack v1.0.0 was tested with Publii 0.48.4 (build 17606).** For other versions as they become available, check the release notes for the tested Publii version and download the `.tar` under **Assets**. New snapshots may be published occasionally; there is no release schedule or commitment to future updates.
 
 Signal Stack is a sample editorial blog about static sites, design, and publishing. The `.tar` is a full Publii site backup, not a standalone theme installer or a static HTML export. It includes:
 

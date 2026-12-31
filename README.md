@@ -61,4 +61,6 @@ The [MIT License](LICENSE) covers original template material GoLinuxCloud has ri
 
 These templates are independent community resources provided as-is, without warranty or guaranteed technical support, maintenance or future compatibility updates. Users are responsible for reviewing, customizing and maintaining their websites. This project is not affiliated with or endorsed by Publii.
 
+You’re welcome to [report a template issue on GitHub](https://github.com/golinuxcloud-com/publii-starter-websites/issues). Include the template and Publii versions and how to reproduce the problem. Fixes are at the maintainer’s discretion and depend on available time.
+
 Before publishing, replace sample policies, contact details, business information, testimonials, and any artwork you do not have permission to use.

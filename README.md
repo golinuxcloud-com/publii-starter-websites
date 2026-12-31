@@ -6,21 +6,23 @@ Download a starter website, import it into Publii, customize the content and des
 
 ## Available Templates
 
-### Modern Blog
+### Technical Blog
 
-A modern editorial blog with sample posts, topic pages, and a focus layout for reading. The demo site is branded Signal Stack.
+An editorial blog with sample technical articles, topic pages, and a focus layout for reading.
 
-[Download v0.1 (.tar)](https://github.com/golinuxcloud-com/publii-starter-websites/releases/download/modern-blog-v0.1/modern-blog-v0.1.tar) · [View versions and screenshots](templates/modern-blog/README.md)
+[Download v0.1 (.tar)](https://github.com/golinuxcloud-com/publii-starter-websites/releases/download/technical-blog-v0.1/technical-blog-v0.1.tar) · [Details and screenshot](templates/technical-blog/README.md)
 
-### Small Business
+### Business Studio
 
-A business website with services, case studies, insights, and a contact page. The demo site is branded Northline Studio.
+A service-business website with service pages, case studies, insights, and a contact page.
 
-[Download v0.1 (.tar)](https://github.com/golinuxcloud-com/publii-starter-websites/releases/download/small-business-v0.1/small-business-v0.1.tar) · [View versions and screenshot](templates/small-business/README.md)
+[Download v0.1 (.tar)](https://github.com/golinuxcloud-com/publii-starter-websites/releases/download/business-studio-v0.1/business-studio-v0.1.tar) · [Details and screenshot](templates/business-studio/README.md)
 
-### Product Catalogue
+### Retail Store
 
-Not yet available. Intended for showcasing products without a cart or checkout.
+A retail catalogue with sample products, categories, and a demo cart. It does not process payments.
+
+[Download v0.1 (.tar)](https://github.com/golinuxcloud-com/publii-starter-websites/releases/download/retail-store-v0.1/retail-store-v0.1.tar) · [Details and screenshot](templates/retail-store/README.md)
 
 [Browse all releases](https://github.com/golinuxcloud-com/publii-starter-websites/releases) · [How to add a template or publish a version](RELEASING.md)
 
@@ -39,7 +41,7 @@ Set your website URL and choose a publishing method in Publii’s server setting
 
 ## License
 
-The [MIT License](LICENSE) covers the original template material GoLinuxCloud has rights to license, including for commercial use. Publii itself, third-party material, and third-party trademarks are not covered. See each template’s README for asset and license notices.
+The [MIT License](LICENSE) covers the original template material GoLinuxCloud has rights to license, including for commercial use. Publii itself, third-party material, and third-party trademarks are not covered. See the [asset notices](THIRD-PARTY-NOTICES.md).
 
 ## Disclaimer
 

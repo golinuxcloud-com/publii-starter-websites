@@ -10,9 +10,11 @@ Import the TAR directly with Publii’s **Install from backup**. Do not unpack i
 
 ## Screenshot
 
-![Technical Blog homepage with a featured banner, topic navigation, and recent posts](https://cdn.jsdelivr.net/gh/golinuxcloud-com/publii-starter-websites@5e758cfb6c86900d9caee132a7abdd3c938dd213/templates/technical-blog/screenshots/homepage.png)
+Captured from the v0.1 backup after restoring it in Publii 0.48.4 (build 17606) on Linux.
 
-[Open the full-size screenshot](https://cdn.jsdelivr.net/gh/golinuxcloud-com/publii-starter-websites@5e758cfb6c86900d9caee132a7abdd3c938dd213/templates/technical-blog/screenshots/homepage.png) · [MIT License](../../LICENSE)
+![Technical Blog homepage with its hero, topic navigation, and four illustrated post cards](https://cdn.jsdelivr.net/gh/golinuxcloud-com/publii-starter-websites@3e397572f0c4b162412117aa3447274936a43d26/templates/technical-blog/screenshots/homepage.png)
+
+[Open the full-size screenshot](https://cdn.jsdelivr.net/gh/golinuxcloud-com/publii-starter-websites@3e397572f0c4b162412117aa3447274936a43d26/templates/technical-blog/screenshots/homepage.png) · [MIT License](../../LICENSE)
 
 ## Features
 

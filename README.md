@@ -23,7 +23,7 @@ For bloggers, technical writers, and independent publishers.
 
 [Screenshot and features](templates/technical-blog/README.md) · [Download v0.1 (.tar)](https://github.com/golinuxcloud-com/publii-starter-websites/releases/download/v0.1/technical-blog-v0.1.tar)
 
-<a href="templates/technical-blog/README.md#screenshot"><img width="360" alt="Technical Blog homepage preview" src="https://cdn.jsdelivr.net/gh/golinuxcloud-com/publii-starter-websites@996119255ed02e64c4c19e64da345d9888633a87/assets/previews/technical-blog.webp"></a>
+<a href="templates/technical-blog/README.md#screenshot"><img width="360" alt="Technical Blog homepage preview" src="https://cdn.jsdelivr.net/gh/golinuxcloud-com/publii-starter-websites@3e397572f0c4b162412117aa3447274936a43d26/assets/previews/technical-blog.webp"></a>
 
 ### Business Studio
 
